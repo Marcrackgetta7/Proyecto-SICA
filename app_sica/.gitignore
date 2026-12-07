@@ -109,3 +109,4 @@ yarn-error.*
 .DS_Store
 Thumbs.db
 desktop.ini
+google-services*.json
